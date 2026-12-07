@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BanglaVoiceKeyboard" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#68C2B4</item>
+        <item name="colorSecondary">#4AA396</item>
+        <item name="android:statusBarColor">#111619</item>
+        <item name="android:navigationBarColor">#111619</item>
+    </style>
+</resources>
